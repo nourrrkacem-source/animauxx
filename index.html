@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawPals - Adoption d'Animaux | nourkacem</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Pink CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Barres de navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-pink sticky-top">
+        <div class="container">
+            <a class="navbar-brand logo-bounce" href="#">
+                <i class="fa-solid fa-paw me-2 text-warning"></i>PawPals
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#animaux">Nos Animaux</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#adoption">Formulaire d'Adoption</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- En-tête / Hero Section avec animations -->
+    <header id="accueil" class="hero-section text-center text-white d-flex align-items-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold animated-title">Donnez un foyer à un compagnon !</h1>
+            <p class="lead mt-3 animated-subtext">Trouvez votre nouvel ami à quatre pattes aujourd'hui.</p>
+            <button id="btn-sound" type="button" class="btn btn-light btn-lg mt-3 me-2 interactive-btn text-pink fw-bold">
+                <i class="fa-solid fa-volume-high me-1"></i> Écouter un aboiement
+            </button>
+            <a href="#animaux" class="btn btn-outline-light btn-lg mt-3 interactive-btn">Découvrir nos animaux</a>
+        </div>
+    </header>
+
+    <!-- Filtres par catégorie -->
+    <section class="py-4 filter-section text-center">
+        <div class="container">
+            <h3 class="mb-3 text-pink fw-bold">Filtrer les animaux</h3>
+            <div class="btn-group" role="group">
+                <button type="button" class="btn btn-outline-pink filter-btn active" data-filter="all">Tous</button>
+                <button type="button" class="btn btn-outline-pink filter-btn" data-filter="chien">Chiens</button>
+                <button type="button" class="btn btn-outline-pink filter-btn" data-filter="chat">Chats</button>
+                <button type="button" class="btn btn-outline-pink filter-btn" data-filter="lapin">Lapins</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cartes des animaux -->
+    <section id="animaux" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 text-pink fw-bold section-title">Nos Animaux à l'Adoption</h2>
+            <div class="row g-4" id="pet-container">
+
+                <!-- Carte 1: Chien Max -->
+                <div class="col-md-4 pet-card-item" data-category="chien">
+                    <div class="card h-100 shadow-sm custom-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Chien Max">
+                            <span class="badge bg-pink pet-badge">Chien</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Max</h5>
+                            <p class="card-text text-muted">Golden Retriever, 2 ans. Joueur, très affectueux et adore les balades.</p>
+                            <button type="button" class="btn btn-pink adopt-click-btn" data-name="Max">
+                                <i class="fa-solid fa-heart me-1"></i> Adopter Max
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 2: Chat Luna -->
+                <div class="col-md-4 pet-card-item" data-category="chat">
+                    <div class="card h-100 shadow-sm custom-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Chat Luna">
+                            <span class="badge bg-pink pet-badge">Chat</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Luna</h5>
+                            <p class="card-text text-muted">Siamois, 1 an. Calme, câline et aime s'endormir au soleil.</p>
+                            <button type="button" class="btn btn-pink adopt-click-btn" data-name="Luna">
+                                <i class="fa-solid fa-heart me-1"></i> Adopter Luna
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 3: Lapin Panpan -->
+                <div class="col-md-4 pet-card-item" data-category="lapin">
+                    <div class="card h-100 shadow-sm custom-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Lapin Panpan">
+                            <span class="badge bg-pink pet-badge">Lapin</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Panpan</h5>
+                            <p class="card-text text-muted">Lapin Nain, 6 mois. Adorable, curieux et adore les carottes fraîches.</p>
+                            <button type="button" class="btn btn-pink adopt-click-btn" data-name="Panpan">
+                                <i class="fa-solid fa-heart me-1"></i> Adopter Panpan
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 4: Chien Rocky -->
+                <div class="col-md-4 pet-card-item" data-category="chien">
+                    <div class="card h-100 shadow-sm custom-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Chien Rocky">
+                            <span class="badge bg-pink pet-badge">Chien</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Rocky</h5>
+                            <p class="card-text text-muted">Bulldog Français, 3 ans. Protecteur, très drôle et grand amateur de siestes.</p>
+                            <button type="button" class="btn btn-pink adopt-click-btn" data-name="Rocky">
+                                <i class="fa-solid fa-heart me-1"></i> Adopter Rocky
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 5: Chat Mimi -->
+                <div class="col-md-4 pet-card-item" data-category="chat">
+                    <div class="card h-100 shadow-sm custom-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Chat Mimi">
+                            <span class="badge bg-pink pet-badge">Chat</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Mimi</h5>
+                            <p class="card-text text-muted">Chat Européen, 8 mois. Énergie débordante, douce et très curieuse.</p>
+                            <button type="button" class="btn btn-pink adopt-click-btn" data-name="Mimi">
+                                <i class="fa-solid fa-heart me-1"></i> Adopter Mimi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 6: Lapin Caramel -->
+                <div class="col-md-4 pet-card-item" data-category="lapin">
+                    <div class="card h-100 shadow-sm custom-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1591382386627-349b692688ff?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Lapin Caramel">
+                            <span class="badge bg-pink pet-badge">Lapin</span>
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold">Caramel</h5>
+                            <p class="card-text text-muted">Lapin Bélier, 1 an. Doux, pacifique et adore qu'on lui brosse le pelage.</p>
+                            <button type="button" class="btn btn-pink adopt-click-btn" data-name="Caramel">
+                                <i class="fa-solid fa-heart me-1"></i> Adopter Caramel
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Formulaire -->
+    <section id="adoption" class="py-5 form-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="card p-4 shadow-lg custom-form-card">
+                        <h2 class="text-center mb-4 text-pink fw-bold">Formulaire de Demande d'Adoption</h2>
+                        <div id="alert-container"></div>
+                        <form id="form-adoption">
+                            
+                            <div class="mb-3">
+                                <label for="nom" class="form-label fw-bold">Nom complet</label>
+                                <input type="text" class="form-control" id="nom" placeholder="Entrez votre nom" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-bold">Adresse Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="nom@exemple.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="telephone" class="form-label fw-bold">Numéro de Téléphone</label>
+                                <input type="tel" class="form-control" id="telephone" placeholder="22 123 456" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="animal-select" class="form-label fw-bold">Animal souhaité</label>
+                                <select class="form-select" id="animal-select" required>
+                                    <option value="" selected disabled>Choisissez un animal...</option>
+                                    <option value="Max">Max (Chien)</option>
+                                    <option value="Luna">Luna (Chat)</option>
+                                    <option value="Panpan">Panpan (Lapin)</option>
+                                    <option value="Rocky">Rocky (Chien)</option>
+                                    <option value="Mimi">Mimi (Chat)</option>
+                                    <option value="Caramel">Caramel (Lapin)</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="message" class="form-label fw-bold">Pourquoi voulez-vous adopter ?</label>
+                                <textarea class="form-control" id="message" rows="3" placeholder="Parlez-nous de votre cadre de vie..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-pink w-100 py-2 fw-bold text-uppercase pulse-on-hover">Envoyer ma demande</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer id="contact" class="bg-pink text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 PawPals - Tous droits réservés.</p>
+            <p class="mb-0 text-white fw-bold glow-text">Développé avec passion par nour kacem</p>
+        </div>
+    </footer>
+
+    <!-- Scripts JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
